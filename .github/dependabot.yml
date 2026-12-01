@@ -12,7 +12,7 @@ updates:
       interval: "cron"
       cronjob: "0 1 * * *"
       timezone: "America/New_York"
-    open-pull-requests-limit: 10
+    open-pull-requests-limit: 0
 
   - package-ecosystem: "docker"
     directory: "/"
@@ -21,7 +21,7 @@ updates:
       interval: "cron"
       cronjob: "30 1 * * *"
       timezone: "America/New_York"
-    open-pull-requests-limit: 10
+    open-pull-requests-limit: 0
 
   - package-ecosystem: "github-actions"
     directories:
@@ -33,7 +33,7 @@ updates:
       interval: "cron"
       cronjob: "0 2 * * *"
       timezone: "America/New_York"
-    open-pull-requests-limit: 10
+    open-pull-requests-limit: 0
     groups:
       docker-actions:
         applies-to: version-updates
@@ -56,7 +56,7 @@ updates:
       interval: "cron"
       cronjob: "30 2 * * *"
       timezone: "America/New_York"
-    open-pull-requests-limit: 10
+    open-pull-requests-limit: 0
 
   - package-ecosystem: "npm"
     directory: "/"
@@ -65,7 +65,7 @@ updates:
       interval: "cron"
       cronjob: "0 3 * * *"
       timezone: "America/New_York"
-    open-pull-requests-limit: 10
+    open-pull-requests-limit: 0
     groups:
       dev-dependencies:
         applies-to: version-updates
@@ -78,7 +78,7 @@ updates:
       interval: "cron"
       cronjob: "30 3 * * *"
       timezone: "America/New_York"
-    open-pull-requests-limit: 10
+    open-pull-requests-limit: 0
 
   - package-ecosystem: "pip"
     directory: "/"
@@ -87,7 +87,7 @@ updates:
       interval: "cron"
       cronjob: "0 4 * * *"
       timezone: "America/New_York"
-    open-pull-requests-limit: 10
+    open-pull-requests-limit: 0
     groups:
       pytest-dependencies:
         applies-to: version-updates
@@ -101,4 +101,4 @@ updates:
       interval: "cron"
       cronjob: "30 4 * * *"
       timezone: "America/New_York"
-    open-pull-requests-limit: 1
+    open-pull-requests-limit: 0
